@@ -12,7 +12,9 @@ App para Android que aparece por cima do Pokémon GO durante a GO Battle League 
 
 - **Círculo:** golpe carregado. `4/5` quer dizer 4 ataques rápidos de 5 para encher.
 - **Losango:** ataque rápido, com o número de turnos.
-- **Borda inteira:** golpe confirmado. **Tracejada:** golpe provável.
+- **Borda inteira:** golpe confirmado. **Tracejada, com "?":** golpe provável.
+- **1,6× em vermelho, 0,63× em azul:** o golpe tira mais ou menos dano por causa dos tipos.
+- **Barra em volta do seu carregado:** quanto da vida que resta ao rival ele tira. Explosão em contorno: pode derrubar, depende dos IVs. Explosão cheia: derruba, se você carregar bem e o rival não usar escudo.
 - **Linha entre os losangos:** aparece quando há um momento melhor para soltar o carregado. O ✓ mostra a hora.
 
 Os golpes prováveis vêm do ranking do PvPoke. O que é estimado pode errar.
@@ -39,6 +41,6 @@ App de fã, não oficial, sem ligação com Niantic, Scopely, Nintendo ou The Po
 
 ## Créditos
 
-- Dados de Pokémon, golpes e ranking: [PvPoke](https://pvpoke.com), licença MIT, Copyright (c) 2019 pvpoke. O texto da licença está no app, em **Sobre**.
+- Dados de Pokémon, golpes e ranking: [PvPoke](https://pvpoke.com), licença MIT, Copyright (c) 2019 pvpoke. O texto da licença está no app, em **Ajustes > Sobre**.
 - Símbolos dos tipos: [duiker101/pokemon-type-svg-icons](https://github.com/duiker101/pokemon-type-svg-icons).
 - Leitura de texto: Google ML Kit.
