@@ -1,46 +1,49 @@
-<img src="icone.png" width="96" alt="Ícone do GBL Companion">
+<img src="icone.png" width="96" alt="GBL Coach icon">
 
-# GBL Companion
+# GBL Coach
 
-App para Android que aparece por cima do Pokémon GO durante a GO Battle League e mostra os golpes do rival, a energia estimada e o momento de soltar o carregado.
+Android app that shows over Pokémon GO during the GO Battle League: the rival's moves, their estimated energy and when to throw your charged move. It also shows the PvP rank of a Pokémon's IVs on the appraisal screen.
 
-**[Baixar a versão mais nova](../../releases/latest)**
+Formerly GBL Companion.
 
-<img src="exemplo.png" width="420" alt="Golpes carregados do rival com a contagem de ataques, e os dois ataques rápidos ligados pela linha de ritmo">
+**[Download the latest version](../../releases/latest)**
 
-## Como ler
+<img src="exemplo.png" width="420" alt="The rival's charged moves with fast move counts, and both fast moves joined by the timing line">
 
-- **Círculo:** golpe carregado. `4/5` quer dizer 4 ataques rápidos de 5 para encher.
-- **Losango:** ataque rápido, com o número de turnos.
-- **Borda inteira:** golpe confirmado. **Tracejada, com "?":** golpe provável.
-- **1,6× em vermelho, 0,63× em azul:** o golpe tira mais ou menos dano por causa dos tipos.
-- **Barra em volta do seu carregado:** quanto da vida que resta ao rival ele tira. Explosão em contorno: pode derrubar, depende dos IVs. Explosão cheia: derruba, se você carregar bem e o rival não usar escudo.
-- **Linha entre os losangos:** aparece quando há um momento melhor para soltar o carregado. O ✓ mostra a hora.
+## How to read it
 
-Os golpes prováveis vêm do ranking do PvPoke. O que é estimado pode errar.
+- **Circle:** charged move. `4/5` means 4 of the 5 fast moves it needs.
+- **Diamond:** fast move, with its number of turns.
+- **Solid border:** confirmed move. **Dashed, with "?":** likely move.
+- **1.6× in red, 0.63× in blue:** the move does more or less damage because of types.
+- **Bar around your charged move:** how much of the rival's remaining HP it takes. Outlined burst: may knock out, depending on IVs. Solid burst: knocks out, if you charge it well and the rival doesn't shield.
+- **Line between the diamonds:** shows up when there is a better moment to throw the charged move. The ✓ marks it.
 
-## Instalar
+Likely moves come from the PvPoke rankings. Estimates can be wrong.
 
-Precisa de Android 10 ou mais novo, em aparelho de 64 bits (arm64).
+## Install
 
-1. Baixe o arquivo `.apk` e abra. O Android pede para permitir a instalação de apps dessa origem.
-2. Abra o GBL Companion, toque em **Iniciar** e permita que ele apareça sobre outros apps.
-3. Toque em **Iniciar** de novo e aceite a captura de tela. O jogo abre em seguida.
+Needs Android 10 or newer on a 64-bit (arm64) device.
 
-Versões novas aparecem como um botão de atualizar dentro do app.
+1. Download the `.apk` file and open it. Android asks you to allow installs from that source.
+2. Open GBL Coach, tap **Start** and allow it to show over other apps.
+3. Tap **Start** again and accept the screen capture. The game opens next.
 
-## Privacidade
+New versions show up as an update button inside the app. Portuguese is available in **Settings > Language**.
 
-A tela é lida só no aparelho e nada dela é enviado. O app não lê a rede do jogo nem toca em nada por você. A internet serve só para procurar e baixar versões novas.
+## Privacy
 
-O registro das lutas vem desligado. Ligado, guarda no aparelho os textos da luta e, se uma barra de vida não for lida, imagens dela.
+The screen is read only on the device and nothing from it is sent. The app doesn't read the game's network traffic or tap anything for you. The internet is used only to look for and download new versions.
 
-## Aviso
+Battle logs are off by default. When on, they keep the battle's text on the device and, if an HP bar can't be read, images of it.
 
-App de fã, não oficial, sem ligação com Niantic, Scopely, Nintendo ou The Pokémon Company. As marcas são dos donos. O uso de apps de terceiros pode contrariar as regras do jogo: use por sua conta.
+## Notice
 
-## Créditos
+Unofficial fan app, not affiliated with Niantic, Scopely, Nintendo or The Pokémon Company. Trademarks belong to their owners. Using third-party apps may go against the game's rules: use at your own risk.
 
-- Dados de Pokémon, golpes e ranking: [PvPoke](https://pvpoke.com), licença MIT, Copyright (c) 2019 pvpoke. O texto da licença está no app, em **Ajustes > Sobre**.
-- Símbolos dos tipos: [duiker101/pokemon-type-svg-icons](https://github.com/duiker101/pokemon-type-svg-icons).
-- Leitura de texto: Google ML Kit.
+## Credits
+
+- Pokémon, move and ranking data: [PvPoke](https://pvpoke.com), MIT License, Copyright (c) 2019 pvpoke. The license text is in the app, under **Settings > About**.
+- Type symbols: [duiker101/pokemon-type-svg-icons](https://github.com/duiker101/pokemon-type-svg-icons).
+- Text recognition: Google ML Kit.
+- Font: Lato, SIL Open Font License.
